@@ -46,8 +46,7 @@ StudCompanion/
 ---
 ## Demo
 
-Live Preview :-
-
+Live Preview :- https://stud-companion.vercel.app/ 
 ---
 ## 🚀 Getting Started
 
