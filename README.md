@@ -1,6 +1,6 @@
-# 📚 Studmate – Student Productivity Dashboard
+# 📚 StudCompanion – Student Productivity Dashboard
 
-Studmate is a modern **all-in-one productivity companion** built with vanilla **HTML, CSS, and JavaScript**.  
+StudCompanion is a modern **all-in-one productivity companion** built with vanilla **HTML, CSS, and JavaScript**.  
 It helps students **track progress, take notes, stay focused, and gamify learning** – all in one place.
 
 ---
@@ -19,7 +19,7 @@ It helps students **track progress, take notes, stay focused, and gamify learnin
 ---
 ## 📂 Project Structure
 ```graphql
-studmate/
+StudCompanion/
 │── index.html      # Main HTML file (UI pages: home, dashboard, notes, settings, etc.)
 │── style.css       # Styling with dark/light theme support
 │── app.js          # Core logic: activities, notes, analytics, AI integration
@@ -31,10 +31,10 @@ studmate/
 ## 🖥️ Demo Preview
 
 ### Home Page
-![Homepage Screenshot](assets/home-demo.png)
+![Homepage Screenshot](assets/Image1.png)
 
 ### Dashboard
-![Dashboard Screenshot](assets/dashboard-demo.png)
+![Dashboard Screenshot](assets/Image2.png)
 
 ### Sticky Notes
 ![Sticky Notes Screenshot](assets/stickynotes-demo.png)
@@ -43,23 +43,23 @@ studmate/
 ![Sticky Notes Screenshot](assets/notes-demo.png)
 
 ### Analytics
-![Sticky Notes Screenshot](assets/analytics-demo.png)
+![Sticky Notes Screenshot](assets/Image3.png)
 
 ### Settings
-![Sticky Notes Screenshot](assets/settings-demo.png)
+![Sticky Notes Screenshot](assets/Image4.png)
 
 
 ---
 ## Demo
 
-Live Preview :-https://ragas958.github.io/Studmate/
+Live Preview :-
 
 ---
 ## 🚀 Getting Started
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/your-username/studmate.git
+git clone https://github.com/your-username/StudCompanion.git
 cd studmate
 ```
 ---
