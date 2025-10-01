@@ -31,22 +31,16 @@ StudCompanion/
 ## 🖥️ Demo Preview
 
 ### Home Page
-![Homepage Screenshot](assets/Image1.png)
+![Homepage Screenshot](assests/Image1.png)
 
 ### Dashboard
-![Dashboard Screenshot](assets/Image2.png)
-
-### Sticky Notes
-![Sticky Notes Screenshot](assets/stickynotes-demo.png)
-
-### Notes
-![Sticky Notes Screenshot](assets/notes-demo.png)
+![Dashboard Screenshot](assests/Image2.png)
 
 ### Analytics
-![Sticky Notes Screenshot](assets/Image3.png)
+![Sticky Notes Screenshot](assests/Image3.png)
 
 ### Settings
-![Sticky Notes Screenshot](assets/Image4.png)
+![Sticky Notes Screenshot](assests/Image4.png)
 
 
 ---
